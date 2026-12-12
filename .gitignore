@@ -1,0 +1,11 @@
+# Carpeta de caché de Python
+__pycache__/
+*.pyc
+
+# Configuraciones locales de VS Code 
+.vscode/
+
+# Entornos virtuales
+.venv/
+env/s
+
